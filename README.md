@@ -8,6 +8,14 @@ Create domains, assign note types, and link your notes with different link types
 - **You sort on the map.** Drag a note, a selection or a whole folder to where it belongs.
 - **Domains, note types and links are saved in your own notes,** as ordinary properties. If you stop using the plugin, your work is still there.
 
+## Try it in a tutorial vault
+
+Want to play with it before you use it on your own notes? [Download the tutorial vault](https://github.com/HeraSkalmold/navigation-graph/raw/main/tutorial/Navigation-Graph-tutorial-vault.zip). It has the plugin inside, 13 short lessons, and example notes to sort and link.
+
+1. Unzip the file.
+2. In Obsidian, choose **Open folder as vault** and pick the unzipped folder.
+3. Choose **Trust author and enable plugins**, and follow the note **Start here**.
+
 ## The views
 
 ### Domain map
