@@ -10,7 +10,7 @@ Create domains, assign note types, and link your notes with different link types
 
 ## Try it in a tutorial vault
 
-Want to play with it before you use it on your own notes? [Download the tutorial vault](https://github.com/HeraSkalmold/navigation-graph/raw/main/tutorial/Navigation-Graph-tutorial-vault.zip). It has the plugin inside, 13 short lessons, and example notes to sort and link.
+Want to play with it before you use it on your own notes? [Download the tutorial vault](https://github.com/HeraSkalmold/navigation-graph/raw/main/tutorial/Tutorial.zip). It has the plugin inside, 13 short lessons, and example notes to sort and link.
 
 1. Unzip the file.
 2. In Obsidian, choose **Open folder as vault** and pick the unzipped folder.
