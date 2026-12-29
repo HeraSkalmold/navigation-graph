@@ -16,5 +16,7 @@
     "obsidian": "^1.5.7",
     "tslib": "^2.6.0",
     "typescript": "^5.4.0"
-  }
+  },
+  "author": "Frida Skalmold",
+  "license": "SEE LICENSE IN LICENSE"
 }
