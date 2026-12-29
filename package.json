@@ -1,6 +1,6 @@
 {
   "name": "navigation-graph",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Create domains, assign note types, and link your notes with different link types, all by drag and drop. Navigate your vault visually on a clean graph.",
   "main": "main.js",
   "type": "module",

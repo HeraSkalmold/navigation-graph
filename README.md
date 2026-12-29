@@ -111,9 +111,9 @@ Files without Obsidian imports, which a website can reuse: `src/data/areaModel.t
 Made by [Frida Skalmold](https://github.com/HeraSkalmold). Navigation Graph is free, and it should stay free.
 
 - **You may** use it for anything, also at work, and change and share the code.
-- **You must** keep the licence and the copyright notice with her name in every copy.
+- **You must** include the [LICENSE](LICENSE) and [NOTICE](NOTICE) files, which name her as the author, in every copy, and say which files you changed.
 - **You may not** sell it, or a product or service that is mostly this plugin.
 
 If you build on it, please also credit Frida Skalmold in your README, with a link to this repository.
 
-The exact terms are in [LICENSE](LICENSE): the MIT License with the Commons Clause.
+The code is source-available under the Apache License 2.0 with the Commons Clause. The exact terms are in [LICENSE](LICENSE).
