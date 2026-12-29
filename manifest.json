@@ -1,8 +1,8 @@
 {
   "id": "navigation-graph",
   "name": "Navigation Graph",
-  "version": "1.0.0",
-  "minAppVersion": "1.6.6",
+  "version": "1.0.1",
+  "minAppVersion": "1.8.10",
   "description": "Create domains, assign note types, and link your notes with different link types, all by drag and drop. Navigate your vault visually on a clean graph.",
   "author": "Frida Skalmold",
   "authorUrl": "https://github.com/HeraSkalmold",

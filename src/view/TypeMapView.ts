@@ -376,10 +376,8 @@ class TypeMap extends Component {
 
   // ---- drawing ----
   private el<K extends keyof SVGElementTagNameMap>(p: Element, tag: K, attr: Record<string, string | number>, cls = ''): SVGElementTagNameMap[K] {
-    const e = p.ownerDocument.createElementNS('http://www.w3.org/2000/svg', tag);
-    for (const k of Object.keys(attr)) e.setAttribute(k, String(attr[k]));
+    const e = p.createSvg(tag, { attr });
     if (cls) e.setAttribute('class', cls);
-    p.appendChild(e);
     return e;
   }
   private text(p: Element, x: number, y: number, s: string, cls: string, anchor = 'middle') {

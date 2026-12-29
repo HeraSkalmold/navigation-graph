@@ -1,6 +1,6 @@
 {
   "name": "navigation-graph",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Create domains, assign note types, and link your notes with different link types, all by drag and drop. Navigate your vault visually on a clean graph.",
   "main": "main.js",
   "type": "module",
@@ -10,8 +10,6 @@
     "test:areas": "esbuild src/data/areaModel.ts src/engine/areaLayout.ts src/data/typeModel.ts src/engine/typeLayout.ts src/data/archiveTag.ts src/engine/branchLayout.ts src/data/linkModel.ts src/engine/webLayout.ts src/data/renameText.ts --bundle --format=esm --outdir=testbuild/areas && node test-areas.mjs && node test-types.mjs && node test-links.mjs && node test-rename.mjs"
   },
   "devDependencies": {
-    "@types/node": "^20.0.0",
-    "builtin-modules": "^3.3.0",
     "esbuild": "^0.21.0",
     "obsidian": "^1.5.7",
     "tslib": "^2.6.0",

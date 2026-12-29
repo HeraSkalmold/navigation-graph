@@ -13,7 +13,7 @@ export class MapSettingTab extends PluginSettingTab {
     el.empty();
     const list = (names: string[], none: string, heading: string, desc: string, show: (n: string) => void) => {
       const top = new Setting(el).setName(heading).setDesc(names.length ? desc : `${desc} ${none}`);
-      names.forEach(n => new Setting(el).setName(n).setClass('kgs-item').addButton(b => b.setButtonText('Show again').onClick(() => { show(n); this.display(); })));
+      names.forEach(n => { new Setting(el).setName(n).setClass('kgs-item').addButton(b => b.setButtonText('Show again').onClick(() => { show(n); this.display(); })); });
       return top;
     };
 
@@ -71,11 +71,11 @@ export class MapSettingTab extends PluginSettingTab {
 
     new Setting(el).setName('Saved views').setHeading();
     new Setting(el).setDesc(s.views.length ? 'A view remembers what is hidden, archived notes, "Show all" and links.' : 'None yet. Use "Views" at the top of a map to save how it looks now.');
-    s.views.forEach(v => new Setting(el).setName(v.name).setClass('kgs-item')
+    s.views.forEach(v => { new Setting(el).setName(v.name).setClass('kgs-item')
       .setDesc([v.hiddenDomains.length ? `Without ${v.hiddenDomains.join(', ')}` : '', v.hiddenTypes.length ? `Without ${v.hiddenTypes.join(', ')}` : ''].filter(Boolean).join('. '))
       .addButton(b => b.setButtonText('Show').onClick(() => { plugin.showView(v); this.display(); }))
       .addExtraButton(b => b.setIcon('pencil').setTooltip('Rename').onClick(() => { void ask(this.app, 'Name for this view', v.name).then(n => { if (n) { v.name = n; void plugin.saveSettings(); this.display(); } }); }))
-      .addExtraButton(b => b.setIcon('trash-2').setTooltip('Delete').onClick(() => { s.views = s.views.filter(x => x !== v); void plugin.saveSettings(); this.display(); })));
+      .addExtraButton(b => b.setIcon('trash-2').setTooltip('Delete').onClick(() => { s.views = s.views.filter(x => x !== v); void plugin.saveSettings(); this.display(); })); });
   }
 
   private async rename() {

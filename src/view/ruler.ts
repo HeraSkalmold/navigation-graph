@@ -29,7 +29,7 @@ export class Ruler {
     const key = room + name, hit = this.known.get(key);
     if (hit !== undefined) return hit;
     if (!this.ctx) {
-      this.ctx = this.root.ownerDocument.createElement('canvas').getContext('2d')!;
+      this.ctx = createEl('canvas').getContext('2d')!;
       this.ctx.font = `14px ${getComputedStyle(this.root).fontFamily}`;
     }
     const fits = (s: string) => this.ctx!.measureText(s).width <= room;

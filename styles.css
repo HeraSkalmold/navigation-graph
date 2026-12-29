@@ -64,7 +64,7 @@
 .kgm-free.is-on,.kgm-item.is-on .kgm-dot{fill:#fff;stroke:#a78bfa;stroke-width:4;}
 .kgm-area.is-over .kgm-disc{fill:color-mix(in srgb,var(--c) 55%,#0e0e19);stroke-width:6;}
 .kgm-item.is-over .kgm-dot{fill:var(--c);stroke:#fff;stroke-width:4;}
-.kgm.is-dragging,.kgm.is-dragging *{cursor:grabbing !important;}
+.kgm.kgm.kgm.is-dragging,.kgm.kgm.kgm.is-dragging *{cursor:grabbing;}
 .kgm-ghost{position:absolute;top:0;left:0;z-index:20;pointer-events:none;background:#a78bfa;color:#140d2b;font-weight:600;font-size:13px;padding:5px 10px;border-radius:14px;white-space:nowrap;}
 .kgm-marquee{position:absolute;z-index:8;border:1px solid #a78bfa;background:rgba(167,139,250,.15);pointer-events:none;}
 .kgm-top{position:absolute;z-index:6;top:0;left:0;right:0;height:48px;padding:0 12px;display:flex;align-items:center;justify-content:space-between;gap:12px;background:rgba(11,12,20,.88);border-bottom:1px solid #262338;}
